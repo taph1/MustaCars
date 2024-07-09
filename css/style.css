@@ -1,0 +1,57 @@
+h1 {
+    color: rgb(207, 63, 63);
+   text-align: center;
+   margin-top: 50px;
+   font-size: 50px;
+   margin-top: auto;
+   padding-bottom: 25px; 
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+    background-color: rgb(234, 168, 68);
+    height: 80px;   
+}
+
+nav a {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    font-weight: bolder;   
+}
+
+#nav, a:hover {
+    border-bottom: 4px solid white;   
+}
+
+body {
+    
+   background-repeat: repeat-y;
+   background-color: bisque;
+}
+
+.hello{
+    position: absolute;
+    height: auto;
+    left: 40px;
+    width: 60px;
+   padding-top: 10px;
+}
+
+p {
+    display: flex;
+   flex-direction: row-reverse;
+   margin-right: 150px;
+     font-size: 50px;
+
+}
+
+.grid-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+    gap: 1rem;
+}
