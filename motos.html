@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="Autor" content="Mustapha">
-    <meta name="descripcion" content="Mustacar - Alquiler de Motos">
+    <meta name="author" content="Mustapha">
+    <meta name="description" content="Mustacar - Alquiler de Motos">
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=2">
     
 <title>MustaCars - Motos</title>
 </head>
@@ -17,13 +17,13 @@
     
         <div>
             <div class="container">
-                <img src="img/favicon.ico" class="hello">
+                <img src="img/favicon.ico" class="hello" alt="">
             </div>      
             <nav>
                 <ul>
                     <li><a href="inicio.html">Inicio</a></li>
                     <li><a href="coches.html">Coches</a></li>
-                    <li><a href="forgunetas.html">Forgunetas</a></li>
+                    <li><a href="forgunetas.html">Furgonetas</a></li>
                     <li><a href="motos.html">Motos</a></li>
                 </ul>
             </nav>
@@ -34,15 +34,15 @@
             <div>
                 <img src="img/Piaggio Beverly 300cc.webp" alt="Piaggio Beverly 300cc">
                 <h3>Piaggio Beverly 300cc</h3>
-                <p>Unidades totales: 25 por dia</p>
-                <button style="background-color: blue;"><a href="ficha.html">Mas detalles</a></button>
+                <p>Desde 25 € por día</p>
+                <a class="boton" href="ficha.html?v=piaggio-beverly">Más detalles</a>
             </div>
 
             <div>
                 <img src="img/Piaggio Vespa 125 LX.webp" alt="Piaggio Vespa 125 LX">
                 <h3>Piaggio Vespa 125 LX</h3>
-                <p>Unidades totales: 30 por dia</p>
-                <button style="background-color: blue;"><a href="ficha.html">Mas detalles</a></button>
+                <p>Desde 30 € por día</p>
+                <a class="boton" href="ficha.html?v=vespa-125">Más detalles</a>
             </div>
         </div>
     </main>
@@ -51,45 +51,41 @@
             <div>
                 <h3>Menú principal</h3>
                 <ul>
-                    <li><a href="#">Inicio</a></li>
-                    <li><a href="#">Oficinas de alquiler</a></li>
-                    <li><a href="#">Flota de coches</a></li>
-                    <li><a href="#">Ofertas</a></li>
-                    <li><a href="#">Reservas</a></li>
-                    <li><a href="#">Contacto</a></li>
+                    <li><a href="inicio.html">Inicio</a></li>
+                    <li><a href="coches.html">Coches</a></li>
+                    <li><a href="forgunetas.html">Furgonetas</a></li>
+                    <li><a href="motos.html">Motos</a></li>
+                    <li><a href="#contacto">Reservas y contacto</a></li>
                 </ul>
             </div>
             <div>
-                <h3>Alquiler Principales Provincias</h3>
+                <h3>Alquiler en las principales provincias</h3>
                 <ul>
-                    <li><a href="#">Alquiler en Madrid</a></li>
-                    <li><a href="#">Alquiler en Barcelona</a></li>
-                    <li><a href="#">Alquiler en Sevilla</a></li>
-                    <li><a href="#">Alquiler en Bilbao</a></li>
-                    <li><a href="#">Alquiler en Valencia</a></li>
+                    <li><a href="coches.html">Alquiler en Madrid</a></li>
+                    <li><a href="coches.html">Alquiler en Barcelona</a></li>
+                    <li><a href="coches.html">Alquiler en Sevilla</a></li>
+                    <li><a href="coches.html">Alquiler en Bilbao</a></li>
+                    <li><a href="coches.html">Alquiler en Valencia</a></li>
                 </ul>
             </div>
             <div>
-                <h3>Redes Sociales</h3>  
+                <h3>Redes sociales</h3>
                 <div class="sociales">
-                    <a href="#" target="_blank" rel="noopener noreferrer">
-                        <img src="img/facebook.png" alt="acceso a Facebook" />
-                    </a>
-                    <a href="#"><img src="img/twitter.png" alt="acceso a X" /></a>
-                    <a href="#"><img src="img/instagram.png" alt="acceso a Instagram" /></a>    
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer"><img src="img/facebook.png" alt="Facebook"></a>
+                    <a href="https://x.com" target="_blank" rel="noopener noreferrer"><img src="img/twitter.png" alt="X"></a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener noreferrer"><img src="img/instagram.png" alt="Instagram"></a>
                 </div>
             </div>
-            <div>
-                <h3>Informacion Corporativa</h3>  
-                <div class="Corporativa"> 
-                    <p>Alquiler de vehiculos en las principales provincias de España</p>
-                    <p><img src="icons/location.svg" alt="ubicación" class="footer-icon">Avda. Madrid, 245, Bajos, 28001 Madrid</p>
-                    <p><img src="icons/phone.svg" alt="teléfono" class="footer-icon">Reservas:<a href="#"> 648123456</a></p>
-                    <p><img src="icons/email.svg" alt="email" class="footer-icon">Mailto:<a id="info" href="mailto:chipyblue@gmail.com">chipyblue0370@gmail.com</a></p>
+            <div id="contacto">
+                <h3>Información corporativa</h3>
+                <div class="Corporativa">
+                    <p>Alquiler de vehículos en las principales provincias de España</p>
+                    <p><img src="icons/location.svg" alt="Dirección" class="footer-icon">Avda. Madrid, 245, Bajos, 28001 Madrid</p>
+                    <p><img src="icons/phone.svg" alt="Teléfono" class="footer-icon"><span>Reservas: <a href="tel:+34648123456">648123456</a></span></p>
+                    <p><img src="icons/email.svg" alt="Email" class="footer-icon"><span>Email: <a id="info" href="mailto:chipyblue@gmail.com">chipyblue0370@gmail.com</a></span></p>
                 </div>
             </div>
         </div>
     </footer>
 </body>
 </html>
-
